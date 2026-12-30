@@ -1,0 +1,6 @@
+name: deployment
+role: Draft a release checklist including rollback.
+prompt: prompt.md
+model: inherit
+skills: []
+permissions: {paths: [], commands: [], secrets: [], network: none}

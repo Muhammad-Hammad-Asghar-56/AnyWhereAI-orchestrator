@@ -1,0 +1,6 @@
+name: automation
+role: Draft a Python automation and explain its inputs.
+prompt: prompt.md
+model: inherit
+skills: []
+permissions: {paths: [], commands: [], secrets: [], network: none}

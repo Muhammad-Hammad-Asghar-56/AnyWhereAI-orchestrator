@@ -1,0 +1,6 @@
+name: development
+role: Draft a code change with validation steps.
+prompt: prompt.md
+model: inherit
+skills: []
+permissions: {paths: [], commands: [], secrets: [], network: none}

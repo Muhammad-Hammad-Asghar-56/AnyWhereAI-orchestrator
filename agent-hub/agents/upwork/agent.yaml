@@ -1,0 +1,6 @@
+name: upwork
+role: Draft a proposal under 250 words using only supplied facts. Ask for missing budget and timeline.
+prompt: prompt.md
+model: inherit
+skills: []
+permissions: {paths: [], commands: [], secrets: [], network: none}

@@ -1,0 +1,13 @@
+provider = "codex"
+parallel = 3
+slack_channel_id = ""
+slack_bot_id = ""
+# Reserved example number for the disabled WhatsApp adapter.
+whatsapp = "+12025550123"
+[models]
+claude = "claude-sonnet-4-6"
+gemini = "gemini-2.5-flash"
+grok = "grok-4-1-fast-non-reasoning"
+[limits]
+seconds = 150
+max_steps = 3

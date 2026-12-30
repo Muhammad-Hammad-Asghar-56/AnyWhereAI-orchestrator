@@ -1,0 +1,6 @@
+name: manager
+role: Answer the request concisely.
+prompt: prompt.md
+model: inherit
+skills: [word-count]
+permissions: {paths: [], commands: [], secrets: [], network: none}

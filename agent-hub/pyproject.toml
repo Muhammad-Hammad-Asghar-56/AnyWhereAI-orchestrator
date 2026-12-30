@@ -1,0 +1,17 @@
+[project]
+name="agent-hub"
+version="0.1.0"
+requires-python=">=3.12,<3.14"
+dependencies=[
+    "fastapi",
+    "uvicorn",
+    "slack-sdk",
+    "websocket-client",
+    "httpx",
+    "python-dotenv",
+    "pydantic>=2,<3",
+    "pyyaml>=6.0.5",
+    "jsonschema>=4.26.0",
+]
+[dependency-groups]
+dev=["pytest"]

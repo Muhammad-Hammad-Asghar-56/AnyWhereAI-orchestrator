@@ -1,0 +1,13 @@
+/work/
+/research-work-mds/
+/MEMORY-*.md
+/PLAN.md
+/PROGRESS.md
+/TODO.md
+/wiki/
+.env
+.env.*
+!.env.example
+/agent-hub/config.toml
+*.db
+*.db-*
